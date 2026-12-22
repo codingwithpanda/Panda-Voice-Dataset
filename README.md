@@ -4,8 +4,11 @@
 
 <div align="center">
 
-| ![Author](https://img.shields.io/badge/Author-Aditya%20Panda-10B981?style=flat-square&labelColor=0F172A) | [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4376--1743-A6CE39?style=flat-square&labelColor=0F172A)](https://orcid.org/0009-0009-4376-1743) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25519595.svg)](https://doi.org/10.5281/zenodo.25519595) | ![Languages](https://img.shields.io/badge/Languages-13-2DD4BF?style=flat-square&labelColor=0F172A) | ![Archives](https://img.shields.io/badge/Archives-564-38BDF8?style=flat-square&labelColor=0F172A) | ![Size](https://img.shields.io/badge/Size-517.88%20GB-0EA5E9?style=flat-square&labelColor=0F172A) | ![License](https://img.shields.io/badge/License-PVRL--1.0-64748B?style=flat-square&labelColor=0F172A) |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| ![Author](https://img.shields.io/badge/Author-Aditya%20Panda-10B981?style=for-the-badge&labelColor=0F172A) | [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4376--1743-A6CE39?style=for-the-badge&labelColor=0F172A&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0009-4376-1743) | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25519595-0EA5E9?style=for-the-badge&labelColor=0F172A&logo=zenodo&logoColor=38BDF8)](https://doi.org/10.5281/zenodo.25519595) |
+| :---: | :---: | :---: |
+
+| ![Languages](https://img.shields.io/badge/Languages-13-2DD4BF?style=for-the-badge&labelColor=0F172A) | ![Archives](https://img.shields.io/badge/Archives-564-6366F1?style=for-the-badge&labelColor=0F172A) | ![Size](https://img.shields.io/badge/Size-517.88%20GB-38BDF8?style=for-the-badge&labelColor=0F172A) | ![Audio](https://img.shields.io/badge/Audio-48%20kHz%20Mono-10B981?style=for-the-badge&labelColor=0F172A) | [![License](https://img.shields.io/badge/License-PVRL--1.0-F59E0B?style=for-the-badge&labelColor=0F172A)](./LICENSE) |
+| :---: | :---: | :---: | :---: | :---: |
 
 </div>
 
