@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Dataset/resolve/main/assets/banner.png" alt="Panda Voice — Panda-Voice-Dataset" width="100%" />
+  <img src="./assets/banner.png" alt="Panda Voice — Panda-Voice-Dataset" width="100%" />
 </p>
 
 <div align="center">
