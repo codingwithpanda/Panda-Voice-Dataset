@@ -4,7 +4,7 @@
 
 <div align="center">
 
-| ![Author](https://img.shields.io/badge/Author-Aditya%20Panda-10B981?style=for-the-badge&labelColor=0F172A) | [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4376--1743-A6CE39?style=for-the-badge&labelColor=0F172A&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0009-4376-1743) | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25519595-0EA5E9?style=for-the-badge&labelColor=0F172A&logo=zenodo&logoColor=38BDF8)](https://doi.org/10.5281/zenodo.25519595) |
+| ![Author](https://img.shields.io/badge/Author-Aditya%20Panda-10B981?style=for-the-badge&labelColor=0F172A) | [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4376--1743-A6CE39?style=for-the-badge&labelColor=0F172A&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0009-4376-1743) | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25519594-0EA5E9?style=for-the-badge&labelColor=0F172A)](https://doi.org/10.5281/zenodo.25519594) |
 | :---: | :---: | :---: |
 
 | ![Languages](https://img.shields.io/badge/Languages-28-2DD4BF?style=for-the-badge&labelColor=0F172A) | ![Archives](https://img.shields.io/badge/Archives-1%2C031-6366F1?style=for-the-badge&labelColor=0F172A) | ![Size](https://img.shields.io/badge/Size-817.08%20GB-38BDF8?style=for-the-badge&labelColor=0F172A) | ![Audio](https://img.shields.io/badge/Audio-48%20kHz%20Mono-10B981?style=for-the-badge&labelColor=0F172A) | [![License](https://img.shields.io/badge/License-PVRL--1.0-F59E0B?style=for-the-badge&labelColor=0F172A)](./LICENSE) |
@@ -34,7 +34,7 @@ Official documentation, schema specification, licensing, citation metadata, and 
 | Metric | Value |
 | :--- | :--- |
 | **Curator** | Aditya Panda ([ORCID: `0009-0009-4376-1743`](https://orcid.org/0009-0009-4376-1743)) |
-| **DOI (Zenodo)** | [`10.5281/zenodo.25519595`](https://doi.org/10.5281/zenodo.25519595) |
+| **DOI (Zenodo)** | [`10.5281/zenodo.25519594`](https://doi.org/10.5281/zenodo.25519594) |
 | **Total Archives** | `1,031` (`451` Male / `580` Female) |
 | **Total Storage** | `817.08 GB` (`760.97 GiB`, `.tar.gz`) |
 | **Languages (`28`)** | All 22 official Indian scheduled languages (Assamese, Bengali, Bodo, Dogri, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Manipuri, Marathi, Nepali, Odia, Punjabi, Sanskrit, Santali, Sindhi, Tamil, Telugu, Urdu) + Bhojpuri, Chhattisgarhi, Magahi, English, Mandarin Chinese, Japanese |
@@ -59,8 +59,8 @@ python validate_archive.py path/to/Panda_Hindi_Male_1.tar.gz --check-all-wavs
   year      = {2026},
   version   = {1.1.0},
   publisher = {Zenodo / Hugging Face},
-  doi       = {10.5281/zenodo.25519595},
-  url       = {https://doi.org/10.5281/zenodo.25519595},
+  doi       = {10.5281/zenodo.25519594},
+  url       = {https://doi.org/10.5281/zenodo.25519594},
   note      = {Hosted on Hugging Face (https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Dataset). Curated by Aditya Panda (ORCID: 0009-0009-4376-1743).}
 }
 ```

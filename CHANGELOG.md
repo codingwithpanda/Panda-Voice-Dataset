@@ -3,6 +3,7 @@
 All notable releases and structural updates to **Panda-Voice-Dataset** are documented in this file.
 
 ## [v1.1.0] - 2026-12-23
+- **Version DOI:** `10.5281/zenodo.25540484` · **Concept DOI (always latest):** `10.5281/zenodo.25519594`
 
 ### Major Multilingual & Multi-Speaker Expansion
 - **Total Archives:** `564` -> **`1,031`** (`451` Male / `580` Female) — **0 sequence gaps, 0 bad paths**
