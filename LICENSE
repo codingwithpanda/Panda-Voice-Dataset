@@ -3,9 +3,11 @@ Version: 1.0
 Effective Date: December 22, 2026
 Copyright (c) 2026 Aditya Panda (adityapanda2608112)
 ORCID: https://orcid.org/0009-0009-4376-1743
+DOI:   https://doi.org/10.5281/zenodo.25519595
 
 Dataset: Panda-Voice-Dataset
 Repository: https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Dataset
+Companion Docs: https://github.com/codingwithpanda/Panda-Voice-Dataset
 
 1. Grant of License
    Subject to the terms and conditions of this License, Aditya Panda grants you a
@@ -17,7 +19,8 @@ Repository: https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Datas
 2. Conditions
    (a) Attribution: You must give appropriate credit to Aditya Panda and cite the
        Panda-Voice-Dataset using the BibTeX / CITATION.cff entry provided in
-       README.md in any publication, model card, report, or derivative release.
+       README.md (DOI: 10.5281/zenodo.25519595) in any publication, model card,
+       report, or derivative release.
    (b) No Unauthorized Redistribution: You may not mirror, repackage, resell, or
        redistribute the raw archives or metadata without prior written permission.
    (c) Responsible Use: You may not use this dataset to impersonate individuals
@@ -50,5 +53,5 @@ Repository: https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Datas
 
 Contact & Licensing Inquiries:
   Hugging Face: https://huggingface.co/adityapanda2608112
+  GitHub:       https://github.com/codingwithpanda/Panda-Voice-Dataset
   ORCID:        https://orcid.org/0009-0009-4376-1743
-

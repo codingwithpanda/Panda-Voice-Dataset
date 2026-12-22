@@ -4,7 +4,7 @@
 
 <div align="center">
 
-| ![Author](https://img.shields.io/badge/Author-Aditya%20Panda-10B981?style=flat-square&labelColor=0F172A) | [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4376--1743-A6CE39?style=flat-square&labelColor=0F172A)](https://orcid.org/0009-0009-4376-1743) | ![Languages](https://img.shields.io/badge/Languages-13-2DD4BF?style=flat-square&labelColor=0F172A) | ![Archives](https://img.shields.io/badge/Archives-564-38BDF8?style=flat-square&labelColor=0F172A) | ![Size](https://img.shields.io/badge/Size-517.88%20GB-0EA5E9?style=flat-square&labelColor=0F172A) | ![Audio](https://img.shields.io/badge/Audio-48%20kHz%20Mono%20PCM__16-10B981?style=flat-square&labelColor=0F172A) | ![License](https://img.shields.io/badge/License-PVRL--1.0-64748B?style=flat-square&labelColor=0F172A) |
+| ![Author](https://img.shields.io/badge/Author-Aditya%20Panda-10B981?style=flat-square&labelColor=0F172A) | [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4376--1743-A6CE39?style=flat-square&labelColor=0F172A)](https://orcid.org/0009-0009-4376-1743) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25519595.svg)](https://doi.org/10.5281/zenodo.25519595) | ![Languages](https://img.shields.io/badge/Languages-13-2DD4BF?style=flat-square&labelColor=0F172A) | ![Archives](https://img.shields.io/badge/Archives-564-38BDF8?style=flat-square&labelColor=0F172A) | ![Size](https://img.shields.io/badge/Size-517.88%20GB-0EA5E9?style=flat-square&labelColor=0F172A) | ![License](https://img.shields.io/badge/License-PVRL--1.0-64748B?style=flat-square&labelColor=0F172A) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
 </div>
@@ -53,9 +53,10 @@ python validate_archive.py path/to/Panda_Hindi_Male_1.tar.gz --check-all-wavs
   title     = {Panda-Voice-Dataset: A Standardized Multilingual and Emotive 48 kHz Speech Corpus},
   year      = {2026},
   version   = {1.0.0},
-  publisher = {Hugging Face},
-  url       = {https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Dataset},
-  note      = {Curated and standardized by Aditya Panda (ORCID: 0009-0009-4376-1743).}
+  publisher = {Zenodo / Hugging Face},
+  doi       = {10.5281/zenodo.25519595},
+  url       = {https://doi.org/10.5281/zenodo.25519595},
+  note      = {Hosted on Hugging Face (https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Dataset). Curated by Aditya Panda (ORCID: 0009-0009-4376-1743).}
 }
 ```
 

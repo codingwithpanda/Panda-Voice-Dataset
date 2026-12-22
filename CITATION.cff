@@ -3,6 +3,7 @@ message: "If you use Panda-Voice-Dataset in your research or models, please cite
 title: "Panda-Voice-Dataset: A Standardized Multilingual and Emotive 48 kHz Speech Corpus"
 type: dataset
 version: "1.0.0"
+doi: "10.5281/zenodo.25519595"
 date-released: "2026-12-22"
 authors:
   - family-names: "Panda"
