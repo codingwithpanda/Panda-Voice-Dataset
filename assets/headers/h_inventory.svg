@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="46" viewBox="0 0 820 46" role="img" aria-label="Language Inventory &amp; Storage Breakdown">
+  <defs>
+    <linearGradient id="bg_hinventory" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.20"/>
+      <stop offset="28%" stop-color="#0F172A" stop-opacity="0.96"/>
+      <stop offset="78%" stop-color="#0F172A" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="acc_hinventory" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="brd_hinventory" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#A78BFA" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="icbg_hinventory" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="818" height="44" rx="11" fill="url(#bg_hinventory)" stroke="url(#brd_hinventory)" stroke-width="1.15"/>
+  <rect x="1" y="9" width="3.8" height="28" rx="1.9" fill="url(#acc_hinventory)">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+
+  <g transform="translate(12, 7)">
+    <rect x="0" y="0" width="32" height="32" rx="8" fill="url(#icbg_hinventory)" stroke="#818CF8" stroke-opacity="0.52" stroke-width="1"/>
+    <g transform="translate(4, 4)">
+      <circle cx="12" cy="12" r="8.5" fill="none" stroke="#818CF8" stroke-width="1.6"/>
+      <ellipse cx="12" cy="12" rx="4" ry="8.5" fill="none" stroke="#A78BFA" stroke-width="1.3">
+        <animate attributeName="rx" values="4;7.5;1.5;4" dur="4.2s" repeatCount="indefinite"/>
+      </ellipse>
+      <line x1="3.8" y1="9" x2="20.2" y2="9" stroke="#C4B5FD" stroke-width="1.1" stroke-opacity="0.8"/>
+      <line x1="3.8" y1="15" x2="20.2" y2="15" stroke="#C4B5FD" stroke-width="1.1" stroke-opacity="0.8"/>
+      <circle cx="12" cy="3.5" r="1.9" fill="#E0E7FF">
+        <animateTransform attributeName="transform" type="rotate" from="0 12 12" to="360 12 12" dur="5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+
+  <text x="55" y="28.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.0" font-weight="700" letter-spacing="-0.15" fill="#F8FAFC">Language Inventory &amp; Storage Breakdown</text>
+
+  <rect x="55" y="35.2" width="352" height="1.6" rx="0.8" fill="url(#acc_hinventory)" fill-opacity="0.52"/>
+  <circle cx="55" cy="36" r="1.9" fill="#A78BFA" opacity="0.95">
+    <animate attributeName="cx" values="55;407;55" dur="4.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="4.4s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="732" y="12" width="74" height="22" rx="11" fill="#6366F1" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.42" stroke-width="1"/>
+  <circle cx="743" cy="23" r="2.4" fill="#A78BFA">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.0s" repeatCount="indefinite"/>
+  </circle>
+  <text x="776.0" y="26.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.55" fill="#A78BFA">13 LANGS</text>
+</svg>

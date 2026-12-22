@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="34" viewBox="0 0 130 34" role="img" aria-label="Citation">
+  <defs>
+    <linearGradient id="h3bg_scitation" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.18"/>
+      <stop offset="70%" stop-color="#0F172A" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="h3acc_scitation" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="128" height="32" rx="8" fill="url(#h3bg_scitation)" stroke="#6366F1" stroke-opacity="0.38" stroke-width="1"/>
+  <rect x="1" y="7" width="3" height="20" rx="1.5" fill="url(#h3acc_scitation)"/>
+
+  <g transform="translate(9, 5)">
+    <rect x="0" y="0" width="24" height="24" rx="6" fill="#6366F1" fill-opacity="0.22" stroke="#C4B5FD" stroke-opacity="0.46" stroke-width="0.9"/>
+    <g transform="translate(2, 2) scale(0.8333)">
+      <rect x="4.5" y="3" width="15" height="18" rx="2.2" fill="#6366F1" fill-opacity="0.20" stroke="#A5B4FC" stroke-width="1.5"/>
+      <line x1="8" y1="8.2" x2="16" y2="8.2" stroke="#C4B5FD" stroke-width="1.6" stroke-linecap="round">
+        <animate attributeName="x2" values="12;16;12" dur="2.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="8" y1="12.2" x2="16" y2="12.2" stroke="#A5B4FC" stroke-width="1.6" stroke-linecap="round">
+        <animate attributeName="x2" values="16;11;16" dur="2.5s" repeatCount="indefinite"/>
+      </line>
+      <line x1="8" y1="16.2" x2="13.5" y2="16.2" stroke="#818CF8" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <text x="41" y="21.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="700" letter-spacing="-0.1" fill="#F1F5F9">Citation</text>
+</svg>

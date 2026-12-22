@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="34" viewBox="0 0 290 34" role="img" aria-label="Unified 9-Column Metadata Schema">
+  <defs>
+    <linearGradient id="h3bg_sschema" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.18"/>
+      <stop offset="70%" stop-color="#0F172A" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="h3acc_sschema" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#E879F9"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="288" height="32" rx="8" fill="url(#h3bg_sschema)" stroke="#A855F7" stroke-opacity="0.38" stroke-width="1"/>
+  <rect x="1" y="7" width="3" height="20" rx="1.5" fill="url(#h3acc_sschema)"/>
+
+  <g transform="translate(9, 5)">
+    <rect x="0" y="0" width="24" height="24" rx="6" fill="#A855F7" fill-opacity="0.22" stroke="#E879F9" stroke-opacity="0.46" stroke-width="0.9"/>
+    <g transform="translate(2, 2) scale(0.8333)">
+      <ellipse cx="12" cy="6" rx="7.8" ry="2.8" fill="#A855F7" fill-opacity="0.32" stroke="#E879F9" stroke-width="1.4"/>
+      <path d="M4.2 6v6c0 1.55 3.5 2.8 7.8 2.8s7.8-1.25 7.8-2.8V6" fill="none" stroke="#C084FC" stroke-width="1.4"/>
+      <path d="M4.2 12v6c0 1.55 3.5 2.8 7.8 2.8s7.8-1.25 7.8-2.8v-6" fill="none" stroke="#E879F9" stroke-width="1.4"/>
+      <circle cx="17" cy="11.5" r="1.2" fill="#F5D0FE">
+        <animate attributeName="cy" values="6;12;18;6" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+
+  <text x="41" y="21.8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="700" letter-spacing="-0.1" fill="#F1F5F9">Unified 9-Column Metadata Schema</text>
+</svg>
