@@ -1,0 +1,32 @@
+{
+  "title": "Panda-Voice-Dataset: A Standardized Multilingual and Emotive 48 kHz Speech Corpus (v1.0.0)",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-22",
+  "description": "Metadata, documentation, validation tooling, and licensing specification for Panda-Voice-Dataset v1.0.0 — a standardized multilingual and emotive 48 kHz Mono PCM_16 speech corpus curated by Aditya Panda (564 single-speaker archives, 517.88 GB across 13 languages). Full audio archives are hosted on Hugging Face.",
+  "creators": [
+    {
+      "name": "Panda, Aditya",
+      "orcid": "0009-0009-4376-1743"
+    }
+  ],
+  "keywords": [
+    "speech",
+    "text-to-speech",
+    "multilingual",
+    "emotional-speech",
+    "voice-cloning",
+    "48kHz",
+    "indic",
+    "panda-voice"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Dataset",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
+  ],
+  "version": "1.0.0"
+}
+

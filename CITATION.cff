@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use Panda-Voice-Dataset in your research or models, please cite it using the metadata below."
+title: "Panda-Voice-Dataset: A Standardized Multilingual and Emotive 48 kHz Speech Corpus"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-22"
+authors:
+  - family-names: "Panda"
+    given-names: "Aditya"
+    orcid: "https://orcid.org/0009-0009-4376-1743"
+    website: "https://huggingface.co/adityapanda2608112"
+url: "https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Dataset"
+repository-code: "https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Dataset"
+license: "LicenseRef-PVRL-1.0"
+keywords:
+  - speech
+  - text-to-speech
+  - tts
+  - multilingual
+  - emotional-speech
+  - voice-cloning
+  - 48khz
+  - indic
+  - panda-voice
+

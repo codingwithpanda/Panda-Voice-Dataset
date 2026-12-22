@@ -1,0 +1,65 @@
+<p align="center">
+  <img src="https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Dataset/resolve/main/assets/banner.png" alt="Panda Voice — Panda-Voice-Dataset" width="100%" />
+</p>
+
+<div align="center">
+
+| ![Author](https://img.shields.io/badge/Author-Aditya%20Panda-10B981?style=flat-square&labelColor=0F172A) | [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4376--1743-A6CE39?style=flat-square&labelColor=0F172A)](https://orcid.org/0009-0009-4376-1743) | ![Languages](https://img.shields.io/badge/Languages-13-2DD4BF?style=flat-square&labelColor=0F172A) | ![Archives](https://img.shields.io/badge/Archives-564-38BDF8?style=flat-square&labelColor=0F172A) | ![Size](https://img.shields.io/badge/Size-517.88%20GB-0EA5E9?style=flat-square&labelColor=0F172A) | ![Audio](https://img.shields.io/badge/Audio-48%20kHz%20Mono%20PCM__16-10B981?style=flat-square&labelColor=0F172A) | ![License](https://img.shields.io/badge/License-PVRL--1.0-64748B?style=flat-square&labelColor=0F172A) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+
+</div>
+
+<br/>
+
+Official documentation, schema specification, licensing, citation metadata, and validation tooling for **[Panda-Voice-Dataset](https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Dataset)** — a standardized multilingual and emotive **48 kHz Mono `PCM_16`** speech corpus curated by **Aditya Panda**.
+
+> **Audio Hosting:** Full `.tar.gz` archives (`517.88 GB`, `564` single-speaker archives) are hosted on Hugging Face at [`adityapanda2608112/Panda-Voice-Dataset`](https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Dataset). This companion repository tracks versioned documentation, licensing, citation metadata, and validation tooling for archival and DOI release via Zenodo.
+
+## Repository Contents
+
+| File | Purpose |
+| :--- | :--- |
+| [`LICENSE`](./LICENSE) | Panda Voice Research License (`PVRL-1.0`, v1.0, effective Dec 22, 2026) |
+| [`CITATION.cff`](./CITATION.cff) | Machine-readable citation metadata (GitHub Cite button + Zenodo) |
+| [`.zenodo.json`](./.zenodo.json) | Zenodo archival & DOI metadata with ORCID linking |
+| [`CHANGELOG.md`](./CHANGELOG.md) | Versioned release history (`v1.0.0`) |
+| [`validate_archive.py`](./validate_archive.py) | Standalone validator for `48 kHz Mono PCM_16` & 9-column schema |
+
+## Quick Summary (`v1.0.0`)
+
+| Metric | Value |
+| :--- | :--- |
+| **Curator** | Aditya Panda ([ORCID: `0009-0009-4376-1743`](https://orcid.org/0009-0009-4376-1743)) |
+| **Total Archives** | `564` (`199` Male / `365` Female) |
+| **Total Storage** | `517.88 GB` (`.tar.gz`) |
+| **Languages** | `13` (Hindi, Maithili, Telugu, Magahi, Chhattisgarhi, Bengali, Kannada, Marathi, Bhojpuri, Gujarati, English, Mandarin Chinese, Japanese) |
+| **Partitions** | `No Emotive Dataset` (`450` / `484.49 GB`) · `Emotive Dataset` (`114` / `33.39 GB`) |
+| **Audio Spec** | `48,000 Hz`, Mono (1 ch), RIFF `.wav` (`PCM_16`) |
+| **Metadata Schema** | `audio_path\|text\|speaker_id\|gender\|language\|emotion\|style\|duration\|sample_rate` |
+
+## Validate an Archive
+
+```bash
+python validate_archive.py path/to/Panda_Hindi_Male_1.tar.gz
+# Verify every WAV header inside the archive:
+python validate_archive.py path/to/Panda_Hindi_Male_1.tar.gz --check-all-wavs
+```
+
+## Citation
+
+```bibtex
+@dataset{panda_voice_dataset_2026,
+  author    = {Panda, Aditya},
+  title     = {Panda-Voice-Dataset: A Standardized Multilingual and Emotive 48 kHz Speech Corpus},
+  year      = {2026},
+  version   = {1.0.0},
+  publisher = {Hugging Face},
+  url       = {https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Dataset},
+  note      = {Curated and standardized by Aditya Panda (ORCID: 0009-0009-4376-1743).}
+}
+```
+
+## License
+
+Released under the **[Panda Voice Research License (PVRL-1.0)](./LICENSE)** for non-commercial academic research, evaluation, and educational use. Commercial use requires written authorization from **Aditya Panda**.
+

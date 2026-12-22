@@ -1,0 +1,54 @@
+Panda Voice Research License (PVRL-1.0)
+Version: 1.0
+Effective Date: December 22, 2026
+Copyright (c) 2026 Aditya Panda (adityapanda2608112)
+ORCID: https://orcid.org/0009-0009-4376-1743
+
+Dataset: Panda-Voice-Dataset
+Repository: https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Dataset
+
+1. Grant of License
+   Subject to the terms and conditions of this License, Aditya Panda grants you a
+   worldwide, royalty-free, non-exclusive, revocable, non-transferable license to
+   access, download, inspect, and use the Panda-Voice-Dataset curation, schema,
+   metadata formatting, tooling, and documentation solely for non-commercial
+   academic research, evaluation, and educational purposes.
+
+2. Conditions
+   (a) Attribution: You must give appropriate credit to Aditya Panda and cite the
+       Panda-Voice-Dataset using the BibTeX / CITATION.cff entry provided in
+       README.md in any publication, model card, report, or derivative release.
+   (b) No Unauthorized Redistribution: You may not mirror, repackage, resell, or
+       redistribute the raw archives or metadata without prior written permission.
+   (c) Responsible Use: You may not use this dataset to impersonate individuals
+       without explicit consent, generate deceptive or fraudulent voice content,
+       harass others, or violate any applicable privacy, publicity, or
+       intellectual property laws.
+   (d) Derivative Research Disclosure: Any non-commercial model or weights trained
+       using this dataset must clearly disclose Panda-Voice-Dataset in its model
+       card and documentation.
+
+3. Commercial Licensing
+   Commercial use, redistribution, or integration into proprietary products or
+   services requires separate written authorization from Aditya Panda.
+
+4. Termination & Severability
+   Any breach of the conditions above automatically terminates the rights granted
+   under this License. If any provision of this License is held unenforceable,
+   the remaining provisions remain in full force and effect.
+
+5. Governing Law
+   This License shall be governed by and construed in accordance with the laws of
+   India, without regard to conflict-of-law principles.
+
+6. Disclaimer of Warranty
+   THE DATASET IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+   FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR
+   BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF
+   THE DATASET.
+
+Contact & Licensing Inquiries:
+  Hugging Face: https://huggingface.co/adityapanda2608112
+  ORCID:        https://orcid.org/0009-0009-4376-1743
+
