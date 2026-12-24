@@ -2,6 +2,26 @@
 
 All notable releases and structural updates to **Panda-Voice-Dataset** are documented in this file.
 
+## [v1.3.0] - 2026-12-24
+- **Concept DOI (always latest):** `10.5281/zenodo.25519594` *(version DOI minted automatically upon GitHub release)*
+
+### Full-Corpus Standardization, Studio Mastering & Quality Benchmark
+- **100.00% Format Integrity Verified (`1,034 / 1,034` archives):**
+  - Full first-header scan identified `18` `PCM_24` archives (`427.25 GB`) and `2` `44.1 kHz` archives (`English_Male_1`, `Gujarati_Male_1`).
+  - Converted all `20` non-standard archives to lossless **`48,000 Hz`, Mono, `PCM_16`** RIFF `.wav`.
+- **Storage Optimization:** `834.85 GB` -> **`657.67 GB`** (`612.50 GiB`) — **`-177.18 GB` reclaimed** with zero loss in perceptual quality.
+- **Non-Destructive Studio Mastering (`34` targeted archives):**
+  - Zero-phase `40 Hz` high-pass rumble/DC removal, conservative silence trimming (`150 ms` padding retained), gentle `-20 dBFS` RMS leveling (`+12 dB` cap), and strict `-1.0 dBFS` peak ceiling.
+  - Hard clipping eliminated: `0.0006%` -> **`0.0000%`**.
+  - Key outlier gains: `English No Emotive` `DNSMOS OVRL` **`2.82 -> 3.13`**, `SI-SDR` **`6.2 -> 23.8 dB`**, `SNR` **`19.9 -> 40.5 dB`**, `Active Speech` **`55.6% -> 73.2%`**.
+- **28-Language Self-Contained Quality Benchmark (`n = 1,125` utterances, `53` archives):**
+  - `DNSMOS P.835`: `OVRL 3.265`, `SIG 3.532`, `BAK 4.088`
+  - `SQUIM_OBJECTIVE`: `PESQ 3.893`, `STOI 0.9928`, `SI-SDR 26.41 dB`
+  - `SNR`: `44.75 dB` (`92.2% >= 30 dB`), `Active Speech`: `75.21%`, `WavLM-SV Speaker Purity`: `0.9519`
+- **Documentation & Visual Redesign:**
+  - Replaced dark neon pill SVG headers and animated dividers with clean, publication-grade native Markdown headings compatible with both light and dark modes.
+  - Added 6 editorial 300-DPI benchmark figures (`assets/benchmarks/fig1`–`fig6`) and reproducible CSV/JSON outputs (`benchmarks/`) with full metric interpretation and ideal target references.
+
 ## [v1.2.0] - 2026-12-23
 - **Concept DOI (always latest):** `10.5281/zenodo.25519594` *(version DOI minted automatically upon GitHub release)*
 

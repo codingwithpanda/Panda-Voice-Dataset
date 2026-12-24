@@ -1,0 +1,61 @@
+group_label,partition,language,gender,archive,n_embs,spk_sim_mean,spk_sim_min,spk_sim_p10
+Assamese_Emotive,Emotive,Assamese,Female,Panda_Assamese_Female_1.tar.gz,20,0.9657,0.8903,0.9432
+Bengali_Emotive,Emotive,Bengali,Female,Panda_Bengali_Female_1.tar.gz,20,0.9685,0.9397,0.9531
+Bodo_Emotive,Emotive,Bodo,Male,Panda_Bodo_Male_1.tar.gz,20,0.9573,0.8729,0.9305
+Dogri_Emotive,Emotive,Dogri,Female,Panda_Dogri_Female_1.tar.gz,20,0.96,0.9079,0.9359
+English_Emotive,Emotive,English,Male,Panda_English_Male_22.tar.gz,10,0.9456,0.9193,0.9259
+English_Emotive,Emotive,English,Female,Panda_English_Female_25.tar.gz,10,0.9575,0.918,0.9383
+Gujarati_Emotive,Emotive,Gujarati,Female,Panda_Gujarati_Female_1.tar.gz,20,0.9564,0.8873,0.9308
+Hindi_Emotive_Female_1,Emotive,Hindi,Female,Panda_Hindi_Female_1.tar.gz,25,0.91,0.6642,0.8296
+Hindi_Emotive_Female_2,Emotive,Hindi,Female,Panda_Hindi_Female_2.tar.gz,25,0.981,0.9495,0.9719
+Hindi_Emotive_Male_1,Emotive,Hindi,Male,Panda_Hindi_Male_1.tar.gz,25,0.9259,0.6518,0.8551
+Hindi_Emotive_Male_2,Emotive,Hindi,Male,Panda_Hindi_Male_2.tar.gz,25,0.9688,0.9264,0.949
+Hindi_Emotive_Male_3,Emotive,Hindi,Male,Panda_Hindi_Male_3.tar.gz,25,0.9354,0.8111,0.8838
+Kannada_Emotive,Emotive,Kannada,Female,Panda_Kannada_Female_1.tar.gz,20,0.9508,0.8789,0.9114
+Kashmiri_Emotive,Emotive,Kashmiri,Male,Panda_Kashmiri_Male_1.tar.gz,20,0.9565,0.8947,0.9222
+Konkani_Emotive,Emotive,Konkani,Female,Panda_Konkani_Female_1.tar.gz,20,0.9598,0.8927,0.9327
+Maithili_Emotive,Emotive,Maithili,Female,Panda_Maithili_Female_1.tar.gz,20,0.9465,0.8689,0.9124
+Malayalam_Emotive,Emotive,Malayalam,Female,Panda_Malayalam_Female_1.tar.gz,20,0.9674,0.922,0.9462
+Manipuri_Emotive,Emotive,Manipuri,Female,Panda_Manipuri_Female_1.tar.gz,20,0.9705,0.9209,0.9555
+Marathi_Emotive,Emotive,Marathi,Female,Panda_Marathi_Female_1.tar.gz,20,0.9466,0.8481,0.9084
+Nepali_Emotive,Emotive,Nepali,Female,Panda_Nepali_Female_1.tar.gz,20,0.9638,0.898,0.9387
+Odia_Emotive,Emotive,Odia,Female,Panda_Odia_Female_1.tar.gz,20,0.9543,0.8344,0.925
+Punjabi_Emotive,Emotive,Punjabi,Male,Panda_Punjabi_Male_1.tar.gz,20,0.9632,0.901,0.9437
+Sanskrit_Emotive,Emotive,Sanskrit,Female,Panda_Sanskrit_Female_1.tar.gz,20,0.9606,0.9091,0.9398
+Santali_Emotive,Emotive,Santali,Male,Panda_Santali_Male_1.tar.gz,20,0.9618,0.9173,0.9388
+Sindhi_Emotive,Emotive,Sindhi,Male,Panda_Sindhi_Male_1.tar.gz,20,0.9701,0.9246,0.9491
+Tamil_Emotive,Emotive,Tamil,Female,Panda_Tamil_Female_1.tar.gz,20,0.9337,0.8178,0.8946
+Telugu_Emotive,Emotive,Telugu,Female,Panda_Telugu_Female_1.tar.gz,20,0.9556,0.886,0.9257
+Urdu_Emotive,Emotive,Urdu,Male,Panda_Urdu_Male_1.tar.gz,20,0.9526,0.8817,0.9238
+Assamese_NoEmotive,No Emotive,Assamese,Male,Panda_Assamese_Male_1.tar.gz,20,0.9655,0.908,0.9457
+Bengali_NoEmotive,No Emotive,Bengali,Male,Panda_Bengali_Male_1.tar.gz,20,0.9741,0.9358,0.9617
+Bhojpuri_NoEmotive,No Emotive,Bhojpuri,Female,Panda_Bhojpuri_Female_1.tar.gz,20,0.9674,0.8997,0.9455
+Bodo_NoEmotive,No Emotive,Bodo,Female,Panda_Bodo_Female_1.tar.gz,20,0.9631,0.9122,0.9406
+Chhattisgarhi_NoEmotive,No Emotive,Chhattisgarhi,Male,Panda_Chhattisgarhi_Male_1.tar.gz,20,0.973,0.9407,0.9571
+Chinese_NoEmotive,No Emotive,Chinese,Male,Panda_Chinese_Male_15.tar.gz,10,0.92,0.7802,0.8477
+Chinese_NoEmotive,No Emotive,Chinese,Female,Panda_Chinese_Female_12.tar.gz,10,0.8685,0.723,0.7951
+Dogri_NoEmotive,No Emotive,Dogri,Male,Panda_Dogri_Male_1.tar.gz,20,0.942,0.8376,0.8967
+English_NoEmotive,No Emotive,English,Male,Panda_English_Male_15.tar.gz,10,0.9327,0.7444,0.87
+English_NoEmotive,No Emotive,English,Female,Panda_English_Female_50.tar.gz,10,0.9347,0.8383,0.8829
+Gujarati_NoEmotive,No Emotive,Gujarati,Male,Panda_Gujarati_Male_1.tar.gz,20,0.9657,0.9188,0.94
+Hindi_NoEmotive,No Emotive,Hindi,Male,Panda_Hindi_Male_48.tar.gz,10,0.9236,0.8433,0.8774
+Hindi_NoEmotive,No Emotive,Hindi,Female,Panda_Hindi_Female_16.tar.gz,10,0.9657,0.9249,0.9453
+Japanese_NoEmotive,No Emotive,Japanese,Male,Panda_Japanese_Male_11.tar.gz,10,0.9684,0.9499,0.9566
+Japanese_NoEmotive,No Emotive,Japanese,Female,Panda_Japanese_Female_51.tar.gz,10,0.9793,0.9568,0.9681
+Kannada_NoEmotive,No Emotive,Kannada,Male,Panda_Kannada_Male_2.tar.gz,20,0.9379,0.6718,0.8354
+Kashmiri_NoEmotive,No Emotive,Kashmiri,Female,Panda_Kashmiri_Female_1.tar.gz,20,0.9557,0.8731,0.8968
+Konkani_NoEmotive,No Emotive,Konkani,Male,Panda_Konkani_Male_1.tar.gz,20,0.9452,0.7862,0.8956
+Magahi_NoEmotive,No Emotive,Magahi,Female,Panda_Magahi_Female_1.tar.gz,20,0.9679,0.938,0.951
+Maithili_NoEmotive,No Emotive,Maithili,Male,Panda_Maithili_Male_1.tar.gz,20,0.9664,0.9021,0.9419
+Malayalam_NoEmotive,No Emotive,Malayalam,Male,Panda_Malayalam_Male_1.tar.gz,20,0.8887,0.5256,0.733
+Manipuri_NoEmotive,No Emotive,Manipuri,Female,Panda_Manipuri_Female_1.tar.gz,20,0.9489,0.8763,0.9122
+Marathi_NoEmotive,No Emotive,Marathi,Female,Panda_Marathi_Female_1.tar.gz,20,0.9801,0.9518,0.9675
+Nepali_NoEmotive,No Emotive,Nepali,Female,Panda_Nepali_Female_1.tar.gz,20,0.9597,0.8842,0.9322
+Odia_NoEmotive,No Emotive,Odia,Female,Panda_Odia_Female_1.tar.gz,20,0.9627,0.898,0.9394
+Punjabi_NoEmotive,No Emotive,Punjabi,Male,Panda_Punjabi_Male_1.tar.gz,20,0.9361,0.8576,0.9011
+Sanskrit_NoEmotive,No Emotive,Sanskrit,Female,Panda_Sanskrit_Female_1.tar.gz,20,0.9591,0.8502,0.9291
+Santali_NoEmotive,No Emotive,Santali,Female,Panda_Santali_Female_1.tar.gz,20,0.9504,0.8895,0.9221
+Sindhi_NoEmotive,No Emotive,Sindhi,Female,Panda_Sindhi_Female_1.tar.gz,20,0.9467,0.8491,0.9033
+Tamil_NoEmotive,No Emotive,Tamil,Male,Panda_Tamil_Male_1.tar.gz,20,0.9415,0.7533,0.8925
+Telugu_NoEmotive,No Emotive,Telugu,Male,Panda_Telugu_Male_1.tar.gz,20,0.9678,0.9067,0.9492
+Urdu_NoEmotive,No Emotive,Urdu,Male,Panda_Urdu_Male_1.tar.gz,20,0.9122,0.4594,0.7917

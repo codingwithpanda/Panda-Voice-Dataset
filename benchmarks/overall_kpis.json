@@ -1,0 +1,16 @@
+{
+  "clips_audited": 1125,
+  "languages_audited": 28,
+  "archives_audited": 53,
+  "format_48k_mono_pcm16_pct": 100.0,
+  "dnsmos_ovrl_mean": 3.265,
+  "dnsmos_sig_mean": 3.532,
+  "dnsmos_bak_mean": 4.088,
+  "pesq_mean": 3.893,
+  "stoi_mean": 0.9928,
+  "sisdr_mean_db": 26.41,
+  "snr_mean_db": 44.75,
+  "speech_ratio_mean_pct": 75.21,
+  "clipping_mean_pct": 0.0,
+  "speaker_purity_mean": 0.9519
+}
