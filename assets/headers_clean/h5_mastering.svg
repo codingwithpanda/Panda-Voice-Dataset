@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="42" viewBox="0 0 650 42">
+  <style>
+  .hd {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    fill: #7B8BA3;
+  }
+</style>
+  <g transform="translate(14,22)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+      <path d="M-1.5 -10.5 h3 l0.7 2.4 a7.2 7.2 0 0 1 1.9 0.8 l2.1 -1.2 2.1 2.1 -1.2 2.1 a7.2 7.2 0 0 1 0.8 1.9 l2.4 0.7 v3 l-2.4 0.7 a7.2 7.2 0 0 1 -0.8 1.9 l1.2 2.1 -2.1 2.1 -2.1 -1.2 a7.2 7.2 0 0 1 -1.9 0.8 l-0.7 2.4 h-3 l-0.7 -2.4 a7.2 7.2 0 0 1 -1.9 -0.8 l-2.1 1.2 -2.1 -2.1 1.2 -2.1 a7.2 7.2 0 0 1 -0.8 -1.9 l-2.4 -0.7 v-3 l2.4 -0.7 a7.2 7.2 0 0 1 0.8 -1.9 l-1.2 -2.1 2.1 -2.1 2.1 1.2 a7.2 7.2 0 0 1 1.9 -0.8 z"
+            fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="0" cy="0" r="3.4" fill="none" stroke="#60A5FA" stroke-width="1.8"/>
+    </g>
+  </g>
+  <text x="36" y="28.5" class="hd">5. Audio Mastering &amp; Standardization Pipeline</text>
+</svg>

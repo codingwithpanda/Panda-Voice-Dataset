@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="42" viewBox="0 0 620 42">
+  <style>
+  .hd {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    fill: #7B8BA3;
+  }
+</style>
+  <g transform="translate(3,10)">
+    <line x1="1" y1="21" x2="22" y2="21" stroke="#059669" stroke-width="1.8" stroke-linecap="round"/>
+    <rect x="3" y="12" width="3.8" height="8" rx="1" fill="#10B981">
+      <animate attributeName="height" values="6;11;6" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="14;9;14" dur="1.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="9.5" y="7" width="3.8" height="13" rx="1" fill="#34D399">
+      <animate attributeName="height" values="13;7;13" dur="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="7;13;7" dur="1.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="16" y="3" width="3.8" height="17" rx="1" fill="#059669">
+      <animate attributeName="height" values="16;10;16" dur="2.0s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="4;10;4" dur="2.0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="36" y="28.5" class="hd">3. Quality Benchmark &amp; Acoustic Validation</text>
+</svg>

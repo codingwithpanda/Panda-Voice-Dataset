@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="42" viewBox="0 0 560 42">
+  <style>
+  .hd {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    fill: #7B8BA3;
+  }
+</style>
+  <g transform="translate(3,10)" fill="none" stroke="#6366F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="11" cy="4.5" rx="9" ry="3.4"/>
+    <path d="M2 4.5v13c0 1.9 4 3.4 9 3.4s9-1.5 9-3.4v-13"/>
+    <path d="M2 11c0 1.9 4 3.4 9 3.4s9-1.5 9-3.4" stroke="#818CF8">
+      <animate attributeName="stroke-opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="11" cy="4.5" r="1.4" fill="#A5B4FC" stroke="none">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <text x="36" y="28.5" class="hd">2. Corpus Inventory</text>
+</svg>
