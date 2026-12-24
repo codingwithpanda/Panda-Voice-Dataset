@@ -7,8 +7,11 @@
 | ![Author](https://img.shields.io/badge/Author-Aditya%20Panda-1D4E89?style=for-the-badge&labelColor=111827) | [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4376--1743-2A6F5E?style=for-the-badge&labelColor=111827&logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0009-4376-1743) | [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25519594-0F4C81?style=for-the-badge&labelColor=111827)](https://doi.org/10.5281/zenodo.25519594) |
 | :---: | :---: | :---: |
 
-| ![Version](https://img.shields.io/badge/Version-v1.3.0-374151?style=for-the-badge&labelColor=111827) | ![Languages](https://img.shields.io/badge/Languages-28-1D4E89?style=for-the-badge&labelColor=111827) | ![Archives](https://img.shields.io/badge/Archives-1%2C034-374151?style=for-the-badge&labelColor=111827) | ![Size](https://img.shields.io/badge/Size-657.67%20GB-2A6F5E?style=for-the-badge&labelColor=111827) | ![Format](https://img.shields.io/badge/Audio-48%20kHz%20Mono%20PCM__16-1D4E89?style=for-the-badge&labelColor=111827) | [![License](https://img.shields.io/badge/License-PVRL--1.0-92400E?style=for-the-badge&labelColor=111827)](./LICENSE) |
-| :---: | :---: | :---: | :---: | :---: | :---: |
+| ![Version](https://img.shields.io/badge/Version-v1.3.0-374151?style=for-the-badge&labelColor=111827) | ![Languages](https://img.shields.io/badge/Languages-28-1D4E89?style=for-the-badge&labelColor=111827) | ![Archives](https://img.shields.io/badge/Archives-1%2C034-374151?style=for-the-badge&labelColor=111827) |
+| :---: | :---: | :---: |
+
+| ![Size](https://img.shields.io/badge/Size-657.67%20GB-2A6F5E?style=for-the-badge&labelColor=111827) | ![Format](https://img.shields.io/badge/Audio-48%20kHz%20Mono%20PCM__16-1D4E89?style=for-the-badge&labelColor=111827) | [![License](https://img.shields.io/badge/License-PVRL--1.0-92400E?style=for-the-badge&labelColor=111827)](./LICENSE) |
+| :---: | :---: | :---: |
 
 </div>
 
