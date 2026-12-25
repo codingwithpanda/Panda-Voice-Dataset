@@ -39,8 +39,9 @@ Official documentation, schema specification, licensing, citation metadata, qual
 A full publication-grade technical report documenting the corpus anatomy, deterministic DSP mastering equations, multi-metric quality audit (`n = 1,125`), limitations, Datasheet, and living-corpus versioning protocol is published directly with this release:
 
 - **Read / Download PDF:** [`Panda-Voice-Dataset_v1.3.0_Research_Paper.pdf`](https://github.com/codingwithpanda/Panda-Voice-Dataset/releases/download/v1.3.0/Panda-Voice-Dataset_v1.3.0_Research_Paper.pdf) (`17` pages · `STIX Two` / `IBM Plex` · `10` vector plates · `144` interactive links)
+- **Paper DOI (Zenodo Preprint):** [`10.5281/zenodo.25617180`](https://doi.org/10.5281/zenodo.25617180) *(Concept: [`10.5281/zenodo.25617179`](https://doi.org/10.5281/zenodo.25617179))*
 - **Overleaf / LaTeX Source Bundle:** [`Panda-Voice-Dataset_v1.3.0_Overleaf_LaTeX.zip`](https://github.com/codingwithpanda/Panda-Voice-Dataset/releases/download/v1.3.0/Panda-Voice-Dataset_v1.3.0_Overleaf_LaTeX.zip)
-- **Concept DOI (always latest):** [`10.5281/zenodo.25519594`](https://doi.org/10.5281/zenodo.25519594) · **Immutable `v1.3.0` Version DOI:** [`10.5281/zenodo.25604046`](https://doi.org/10.5281/zenodo.25604046)
+- **Dataset Concept DOI (always latest):** [`10.5281/zenodo.25519594`](https://doi.org/10.5281/zenodo.25519594) · **Immutable `v1.3.0` Version DOI:** [`10.5281/zenodo.25604046`](https://doi.org/10.5281/zenodo.25604046)
 
 ## Verified Summary (`v1.3.0` — December 24, 2026)
 
