@@ -38,10 +38,12 @@ Official documentation, schema specification, licensing, citation metadata, qual
 
 A full publication-grade technical report documenting the corpus anatomy, deterministic DSP mastering equations, multi-metric quality audit (`n = 1,125`), limitations, Datasheet, and living-corpus versioning protocol is published directly with this release:
 
-- **Read / Download PDF:** [`Panda-Voice-Dataset_v1.3.0_Research_Paper.pdf`](https://github.com/codingwithpanda/Panda-Voice-Dataset/releases/download/v1.3.0/Panda-Voice-Dataset_v1.3.0_Research_Paper.pdf) (`17` pages · `STIX Two` / `IBM Plex` · `10` vector plates · `144` interactive links)
-- **Paper DOI (Zenodo, always latest):** [`10.5281/zenodo.25617179`](https://doi.org/10.5281/zenodo.25617179)
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.5281%2Fzenodo.25617179-2A6F5E?style=for-the-badge&labelColor=111827)](https://doi.org/10.5281/zenodo.25617179) [![Direct PDF](https://img.shields.io/badge/Direct%20PDF-17%20Pages%20Vector-B84A27?style=for-the-badge&labelColor=111827)](https://github.com/codingwithpanda/Panda-Voice-Dataset/releases/download/v1.3.0/Panda-Voice-Dataset_v1.3.0_Research_Paper.pdf)
+
+- **Paper (Zenodo, always latest):** [`10.5281/zenodo.25617179`](https://doi.org/10.5281/zenodo.25617179)
+- **Direct PDF (GitHub Release):** [`Panda-Voice-Dataset_v1.3.0_Research_Paper.pdf`](https://github.com/codingwithpanda/Panda-Voice-Dataset/releases/download/v1.3.0/Panda-Voice-Dataset_v1.3.0_Research_Paper.pdf) (`17` pages · `STIX Two` / `IBM Plex` · `10` vector plates · `144` interactive links)
 - **Overleaf / LaTeX Source Bundle:** [`Panda-Voice-Dataset_v1.3.0_Overleaf_LaTeX.zip`](https://github.com/codingwithpanda/Panda-Voice-Dataset/releases/download/v1.3.0/Panda-Voice-Dataset_v1.3.0_Overleaf_LaTeX.zip)
-- **Dataset DOI (Zenodo, always latest):** [`10.5281/zenodo.25519594`](https://doi.org/10.5281/zenodo.25519594)
+- **Dataset (Zenodo, always latest):** [`10.5281/zenodo.25519594`](https://doi.org/10.5281/zenodo.25519594)
 
 ## Verified Summary (`v1.3.0` — December 24, 2026)
 
