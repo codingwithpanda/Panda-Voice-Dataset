@@ -32,6 +32,15 @@ Official documentation, schema specification, licensing, citation metadata, qual
 | [`validate_archive.py`](./validate_archive.py) | Standalone archive & WAV header validator (`48 kHz Mono PCM_16`, 9-column schema) |
 | [`benchmarks/`](./benchmarks/) | Reproducible `v1.3.0` quality audit outputs (`overall_kpis.json`, CSVs, summary report) |
 | [`assets/benchmarks/`](./assets/benchmarks/) | Editorial 300-DPI quality benchmark figures (`fig1`–`fig6`) |
+| [`paper/`](./paper/) | 17-page vector Technical Report PDF, Overleaf LaTeX source bundle, and update guide |
+
+## Technical Report (`v1.3.0` — 17-Page Vector PDF)
+
+A full publication-grade technical report documenting the corpus anatomy, deterministic DSP mastering equations, multi-metric quality audit (`n = 1,125`), limitations, Datasheet, and living-corpus versioning protocol is published directly with this release:
+
+- **Read / Download PDF:** [`Panda-Voice-Dataset_v1.3.0_Research_Paper.pdf`](https://github.com/codingwithpanda/Panda-Voice-Dataset/releases/download/v1.3.0/Panda-Voice-Dataset_v1.3.0_Research_Paper.pdf) (`17` pages · `STIX Two` / `IBM Plex` · `10` vector plates · `144` interactive links)
+- **Overleaf / LaTeX Source Bundle:** [`Panda-Voice-Dataset_v1.3.0_Overleaf_LaTeX.zip`](https://github.com/codingwithpanda/Panda-Voice-Dataset/releases/download/v1.3.0/Panda-Voice-Dataset_v1.3.0_Overleaf_LaTeX.zip)
+- **Concept DOI (always latest):** [`10.5281/zenodo.25519594`](https://doi.org/10.5281/zenodo.25519594) · **Immutable `v1.3.0` Version DOI:** [`10.5281/zenodo.25604046`](https://doi.org/10.5281/zenodo.25604046)
 
 ## Verified Summary (`v1.3.0` — December 24, 2026)
 
