@@ -2,6 +2,18 @@
 
 All notable releases and structural updates to **Panda-Voice-Dataset** are documented in this file.
 
+## [v1.4.0] - 2026-12-28
+- **Concept DOI (always latest):** `10.5281/zenodo.25519594` *(version DOI minted automatically upon GitHub release)*
+
+### English Multi-Speaker Expansion (`100+ M / 100+ F` in BOTH Partitions)
+- **Total Archives:** `1,034` -> **`1,305`** (`584` Male / `721` Female) — **`+271` new English archives**, **`0` gaps, `0` bad paths**
+- **Total Storage:** `657.67 GB` -> **`680.25 GB`** (`633.53 GiB` / `680,250,387,088` bytes)
+- **No Emotive Dataset (`English/`):** `49 M / 64 F` -> **`107 M / 139 F`** (**`246` archives**, **`40.65 GB`**; **`+133`** single-speaker archives)
+- **Emotive Dataset (`English/`):** `48 M / 64 F` -> **`121 M / 129 F`** (**`250` archives**, **`26.27 GB`**; **`+138`** single-speaker archives, **strictly zero `neutral` clips**, SHA-256 deduplicated removing `14,000` exact duplicates)
+- **Combined English:** **`228 M / 268 F` = `496` single-speaker archives (`66.92 GB`)**
+- **Standardization & Verification:** Every new archive mastered through the exact 6-stage **`48,000 Hz Mono PCM_16`** DSP pipeline (`40 Hz` zero-phase HPF, `-42 dB` trim w/ `150 ms` pad, `-20 dBFS` RMS / `+12 dB` cap, `-1.0 dBFS` peak ceiling), verified `0.0000%` clipping, exact 9-column UTF-8 manifests, and live remote byte-size checks.
+- **Technical Report (`v1.4.0`):** Rebuilt 17-page vector PDF (`STIX Two` / `IBM Plex`, 10 vector plates, 144 interactive links) + synced Overleaf LaTeX bundle.
+
 ## [v1.3.0] - 2026-12-24
 - **Concept DOI (always latest):** `10.5281/zenodo.25519594` *(version DOI minted automatically upon GitHub release)*
 
